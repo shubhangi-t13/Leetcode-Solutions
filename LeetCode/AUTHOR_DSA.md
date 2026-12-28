@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 4 / 238 (1.7%)
+- **Completed:** 5 / 238 (2.1%)
 
 ---
 
@@ -172,7 +172,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Number of Segments in a String
 - [ ] First Occurrence in a String
 - [ ] Shuffle String
-- [ ] Merge Strings Alternately
+- [x] [Merge Strings Alternately](./Java/Easy/Merge Strings Alternately/)
 - [ ] Fizz Buzz
 - [ ] Number of Strings That Appear as Substrings in Word
 - [ ] Count Asterisks
